@@ -1,0 +1,18 @@
+local inv = {
+	"espada",
+	"escudo"
+}
+
+local function removerItem(posicao)
+	
+	table.remove(inv, posicao)
+	
+	local quantidade = #inv
+	
+	print("Sobraram " .. quantidade .. " Itens")
+	
+end
+
+removerItem(1)
+removerItem(2)
+removerItem(1)
