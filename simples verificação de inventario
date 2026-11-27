@@ -1,0 +1,25 @@
+-- 1 inventario
+local invetario = {
+	"espada",
+	"espada",
+	"espada",
+	"escudo",
+	"armadura",
+	"pocao"
+}
+-- variavel quantidade de espada
+local quantidade = 0
+
+for posicao, item in ipairs(invetario) do
+	if item == "espada" then
+		quantidade += 1
+	end
+end  
+
+if quantidade >= 3 then
+	print("você tem toda as espadas do jogo!")
+elseif quantidade >= 1 then
+	print("você tem: " .. quantidade .. " de espadas parabbens!")
+else
+	warn("voce não tem nenhuma espada no inventario")
+end
