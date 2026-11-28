@@ -1,0 +1,17 @@
+local inventario = {
+	"espada",
+	"escudo",
+	"pocao"
+}
+
+for indice, item in ipairs(inventario) do
+	
+	if item == "espada" then
+		table.remove(inventario, indice)
+	end
+	
+end
+
+for indice, item in ipairs(inventario) do
+	print(indice, item)
+end
